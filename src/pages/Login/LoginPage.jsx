@@ -153,10 +153,6 @@ export default function LoginPage() {
             </button>
           </form>
 
-          <p className="text-center text-xs text-slate-400 mt-6">
-            Demo mode — any email + any password will sign you in.
-          </p>
-
           <div className="mt-8 pt-5 border-t border-slate-200 dark:border-slate-700">
             <p className="text-xs text-slate-400 text-center">
               © 2026 Greater Chennai Corporation · Waste Management Division
